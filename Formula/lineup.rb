@@ -5,24 +5,24 @@
 class Lineup < Formula
   desc "CLI for lineup, an IPTV channel, M3U playlist and XMLTV guide manager"
   homepage "https://github.com/alexey-lapin/lineup"
-  version "0.7.0"
+  version "0.7.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/alexey-lapin/lineup/releases/download/v0.7.0/lineup-cli-v0.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d74d6bef3fa15273bf6e44430dadee78f12182cf92e23d44a10015b652a30bac"
+      url "https://github.com/alexey-lapin/lineup/releases/download/v0.7.1/lineup-cli-v0.7.1-aarch64-apple-darwin.tar.gz"
+      sha256 "af34d1e47697d6f93f72d35143137d2847a820d1851bd4e9d351e567115b48db"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alexey-lapin/lineup/releases/download/v0.7.0/lineup-cli-v0.7.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1ad181a031a332d0025f9425cba009f0dfa737907d7b737b53b105adbb4a5066"
+      url "https://github.com/alexey-lapin/lineup/releases/download/v0.7.1/lineup-cli-v0.7.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "294f1f3b5de84505d52e41b8de5ae0e7bb6873d2358627eb370af29a12e52e0a"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alexey-lapin/lineup/releases/download/v0.7.0/lineup-cli-v0.7.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e61f7afc16c792aac105454dfc5f216a3c15705c67e97afb1ba625b8648e0070"
+      url "https://github.com/alexey-lapin/lineup/releases/download/v0.7.1/lineup-cli-v0.7.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7a6ac2f1451f48d894507b9c94de5d2c3d34e6a8904163e1cb43769a1a691ec6"
     end
   end
 
@@ -32,7 +32,7 @@ class Lineup < Formula
   end
 
   test do
-    assert_match "lineup 0.7.0", shell_output("#{bin}/lineup --version")
+    assert_match "lineup 0.7.1", shell_output("#{bin}/lineup --version")
     # The client-only build: no server inside.
     assert_match "unrecognized subcommand", shell_output("#{bin}/lineup serve 2>&1", 2)
   end
