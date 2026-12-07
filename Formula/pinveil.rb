@@ -5,24 +5,24 @@
 class Pinveil < Formula
   desc "Zero-knowledge one-time secret sharing CLI"
   homepage "https://github.com/alexey-lapin/pinveil"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/alexey-lapin/pinveil/releases/download/v0.1.0/pinveil_0.1.0_darwin_arm64.tar.gz"
-      sha256 "a65384ae9f8fdc9db30842c1f6a546cd6de2537e67505cccddaaec6cc58a87f3"
+      url "https://github.com/alexey-lapin/pinveil/releases/download/v0.2.0/pinveil_0.2.0_darwin_arm64.tar.gz"
+      sha256 "3da2ea76296e2668bbbd9dc46250ad26d30b59f7f032699b8f6de4bcf18df98b"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alexey-lapin/pinveil/releases/download/v0.1.0/pinveil_0.1.0_linux_amd64.tar.gz"
-      sha256 "3037012003303ea2353cfed7d7ffbd36837753a44e24ff17f1ebaa416ba91701"
+      url "https://github.com/alexey-lapin/pinveil/releases/download/v0.2.0/pinveil_0.2.0_linux_amd64.tar.gz"
+      sha256 "b44a459349e40594f1a9ddb350fdc7f0cfb7b09de8134dd20e2cf524dd6f25d3"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alexey-lapin/pinveil/releases/download/v0.1.0/pinveil_0.1.0_linux_arm64.tar.gz"
-      sha256 "80d9579d56c394295b1e728bd2c6408634cecd281bef514a53677a3f4e717510"
+      url "https://github.com/alexey-lapin/pinveil/releases/download/v0.2.0/pinveil_0.2.0_linux_arm64.tar.gz"
+      sha256 "39d4510e38ca8de8f5c86801ebff50b8065ae71f58bafeafd30dd7eea84e03cc"
     end
   end
 
@@ -31,6 +31,6 @@ class Pinveil < Formula
   end
 
   test do
-    assert_match "pinveil 0.1.0", shell_output("#{bin}/pinveil --version")
+    assert_match "pinveil 0.2.0", shell_output("#{bin}/pinveil --version")
   end
 end
