@@ -5,9 +5,9 @@
 class Aforesaid < Formula
   desc "Records calls and turns them into transcripts, all on your computer"
   homepage "https://github.com/alexey-lapin/aforesaid"
-  url "https://github.com/alexey-lapin/aforesaid/releases/download/v0.1.0/aforesaid_0.1.0_darwin_arm64.tar.gz"
-  version "0.1.0"
-  sha256 "9d6523e792f835cea456df255bf6c96cf54678afa0d4f906a9d9b27dfa079f44"
+  url "https://github.com/alexey-lapin/aforesaid/releases/download/v0.2.0/aforesaid_0.2.0_darwin_arm64.tar.gz"
+  version "0.2.0"
+  sha256 "f39ec64db53d2107f3eda2d097193a18495e188da5042085c6be5213f19b68e7"
   license "MIT"
 
   depends_on arch: :arm64
@@ -33,6 +33,6 @@ class Aforesaid < Formula
   end
 
   test do
-    assert_equal "0.1.0", shell_output("#{bin}/aforesaid --version").strip
+    assert_equal "0.2.0", shell_output("#{bin}/aforesaid --version").strip
   end
 end
